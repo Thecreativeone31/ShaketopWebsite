@@ -8,26 +8,26 @@
 <link rel="icon" href="img/logo-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Londrina+Solid:wght@900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Rubik:wght@800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="page-menu">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="logo" href="index.html"><img src="img/logo-240.png" width="96" height="96" alt="ShakeTop home"></a>
-  <nav aria-label="Main"><a href="menu.html" aria-current="page">Menu</a><a href="about.html">About us</a><a href="find-us.html">Find us</a></nav>
-  <div class="order top-order"><a class="btn" href="https://www.ubereats.com/store/shaketop-milkshakes-montgomery-st/3XiQ32JIVoqLlviHNSKDWg" target="_blank" rel="noopener">Order on Uber Eats</a><a class="btn" href="https://www.doordash.com/store/shaketop-new-york-2262160/2348026/" target="_blank" rel="noopener">Order on DoorDash</a></div>
+  <nav aria-label="Main"><a href="menu.html" aria-current="page">Menu</a><a href="about.html">About us</a><a href="find-us.html">Find us</a><a class="ig" href="https://www.instagram.com/shaketop_milkshakes/" target="_blank" rel="noopener">Instagram</a></nav>
+  <div class="order top-order"><a class="btn" href="https://www.ubereats.com/store/shaketop-milkshakes-montgomery-st/3XiQ32JIVoqLlviHNSKDWg" target="_blank" rel="noopener"><span>Order on&nbsp;</span>Uber Eats</a><a class="btn" href="https://www.doordash.com/store/shaketop-new-york-2262160/2348026/" target="_blank" rel="noopener"><span>Order on&nbsp;</span>DoorDash</a></div>
 </header>
 <main id="main">
 <div class="wrap menu">
   <div class="head"><h1>Menu</h1><nav aria-label="Menu sections"><a href="#shakes">Milkshakes</a><a href="#sundaes">Sundaes</a></nav></div>
-  <p class="note">These are starting prices. Your total depends on the toppings and mix-ins you add in the app.</p>
+  <p class="note">These are starting prices. Add toppings and mix-ins on <a href="https://www.ubereats.com/store/shaketop-milkshakes-montgomery-st/3XiQ32JIVoqLlviHNSKDWg" target="_blank" rel="noopener">Uber Eats</a> or <a href="https://www.doordash.com/store/shaketop-new-york-2262160/2348026/" target="_blank" rel="noopener">DoorDash</a>.</p>
   <section id="shakes"><h2>Milkshakes</h2>
   <ul class="grid" role="list">
     <li class="item"><img src="img/cereal.jpg" width="1111" height="632" alt="Cereal shake covered in colorful cereal with a swirl of whipped cream"><div><h3>Cereal</h3><p class="price">From $2.75</p><p>Your favorite cereal crushed into ice cream and whole milk, with more on top.</p></div></li>
     <li class="item"><img src="img/oreo.jpg" width="885" height="885" alt="Oreo shake piled with whole Oreos and chocolate sprinkles"><div><h3>Oreo Double Stuf</h3><p class="price">From $3.25</p><p>Oreo pieces blended with your ice cream and whole milk, crushed Oreos on top.</p></div></li>
-    <li class="item"><img src="img/peanut-butter-cup.jpg" width="630" height="630" alt="Peanut butter cup shake with fudge down the cup and a whole candy on top"><div><h3>Peanut Butter Cup</h3><p class="price">From $3.49</p><p>Peanut butter cups, your choice of ice cream and whole milk.</p></div></li>
-    <li class="item"><img src="img/nutella.jpg" width="630" height="630" alt="Chocolate shake with whipped cream, chocolate pieces and sprinkles" loading="lazy"><div><h3>Nutella</h3><p class="price">From $2.99</p><p>Nutella, ice cream and whole milk.</p></div></li>
+    <li class="item"><img class="soft" src="img/peanut-butter-cup.jpg" width="630" height="630" alt="Peanut butter cup shake with fudge down the cup and a whole candy on top"><div><h3>Peanut Butter Cup</h3><p class="price">From $3.49</p><p>Peanut butter cups, your choice of ice cream and whole milk.</p></div></li>
+    <li class="item"><img class="soft" src="img/nutella.jpg" width="630" height="630" alt="Chocolate shake with whipped cream, chocolate pieces and sprinkles" loading="lazy"><div><h3>Nutella</h3><p class="price">From $2.99</p><p>Nutella, ice cream and whole milk.</p></div></li>
     <li class="item"><img src="img/classic.jpg" width="1200" height="1200" alt="Cookies and cream shake with whipped cream and chocolate sprinkles" loading="lazy"><div><h3>ShakeTop Shake</h3><p class="price">From $1.99</p><p>Your choice of ice cream and whole milk. Add any toppings you want.</p></div></li>
     <li class="item"><img src="img/protein.jpg" width="1200" height="1200" alt="Green protein shake with whipped cream and green sprinkles" loading="lazy"><div><h3>Protein</h3><p class="price">From $4.49</p><p>30 grams of vanilla whey protein, ice cream and whole milk.</p></div></li>
   </ul>
@@ -38,8 +38,9 @@
   </ul></section>
   <section id="sundaes"><h2>Sundaes</h2>
   <div class="sundae"><h3>Build Your Own Sundae</h3><p class="price">From $4.49</p><p>Pick your ice cream and syrup. Ask for whipped cream and you get three swirls and three cherries. Hot fudge is optional. Cereal and other mix-ins cost extra.</p></div></section>
-  <p class="allergy"><strong>Allergies:</strong> most of our products contain milk. Some contain eggs, peanuts, fruit, tree nuts, soy or wheat. We try to avoid cross-contact but can’t guarantee it.</p>
+  <div class="allergy"><p><strong>Allergies:</strong> most of our products contain milk. Some contain eggs, peanuts, fruit, tree nuts, soy or wheat. We try to avoid cross-contact but can’t guarantee it.</p></div>
 </div>
+<section class="strip blue"><div><h2>Pick your toppings in the app</h2><div class="order "><a class="btn" href="https://www.ubereats.com/store/shaketop-milkshakes-montgomery-st/3XiQ32JIVoqLlviHNSKDWg" target="_blank" rel="noopener"><span>Order on&nbsp;</span>Uber Eats</a><a class="btn" href="https://www.doordash.com/store/shaketop-new-york-2262160/2348026/" target="_blank" rel="noopener"><span>Order on&nbsp;</span>DoorDash</a></div></div></section>
 </main>
 <footer>
   <div>
@@ -47,6 +48,6 @@
     <p><a href="https://www.instagram.com/shaketop_milkshakes/" target="_blank" rel="noopener">Instagram</a><a href="https://www.ubereats.com/store/shaketop-milkshakes-montgomery-st/3XiQ32JIVoqLlviHNSKDWg" target="_blank" rel="noopener">Uber Eats</a><a href="https://www.doordash.com/store/shaketop-new-york-2262160/2348026/" target="_blank" rel="noopener">DoorDash</a></p>
   </div>
 </footer>
-<div class="bar" role="group" aria-label="Order online"><span>Order on</span><a class="btn" href="https://www.ubereats.com/store/shaketop-milkshakes-montgomery-st/3XiQ32JIVoqLlviHNSKDWg" target="_blank" rel="noopener">Uber Eats</a><a class="btn" href="https://www.doordash.com/store/shaketop-new-york-2262160/2348026/" target="_blank" rel="noopener">DoorDash</a></div>
+<div class="bar" role="group" aria-label="Order or follow"><a class="btn" href="https://www.ubereats.com/store/shaketop-milkshakes-montgomery-st/3XiQ32JIVoqLlviHNSKDWg" target="_blank" rel="noopener">Uber Eats</a><a class="btn" href="https://www.doordash.com/store/shaketop-new-york-2262160/2348026/" target="_blank" rel="noopener">DoorDash</a><a class="btn line" href="https://www.instagram.com/shaketop_milkshakes/" target="_blank" rel="noopener">Instagram</a></div>
 </body>
 </html>
