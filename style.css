@@ -38,7 +38,6 @@ h2{font-size:29px;line-height:1.15}
 .fill{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .more{padding-top:8px}
 
-.soft{filter:contrast(1.12) saturate(1.1)}
 .tile{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:16px;height:100%;color:var(--ink);text-decoration:none}
 .tile>div{padding:18px var(--gut);flex:1;min-width:0}
 .tile h2{font-size:23px}
